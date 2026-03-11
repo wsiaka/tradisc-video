@@ -1,0 +1,18 @@
+Scene 02 — Cultural Heritage (4 seconds / 120 frames / 1920x1080)
+
+Background: Simulated African savanna — sky blue → sandy orange → earth brown → dark soil gradient.
+Silhouetted acacia tree (right side, CSS shapes, dark brown #2d1b00).
+Subtle Ken Burns zoom: background scales 1.08→1.0 over the full scene.
+Dark overlay starts at 100% opacity → fades to 55% over first 30 frames.
+
+Frame 20–50: Headline block slides in from left (x: -60→0) and fades in.
+- Eyebrow: "IMMERSE YOURSELF" — 14px, orange #F5A623, letter-spacing 4px.
+- Main: "Rich Cultural / Heritage" — 58px bold white, line-height 1.15, text-shadow.
+
+Frame 45–75: Subtext fades in below headline.
+- Teal divider bar (60px × 3px, #0FA3B1) appears first.
+- Body: "Ancient traditions and vibrant local / communities await your discovery."
+- 20px, white 85% opacity, italic, line-height 1.6.
+
+Frame 70–95: Two pill badges fade in: "500+ Destinations", "50+ Awards"
+- Style: teal border, semi-transparent teal background, white text.

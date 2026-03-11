@@ -1,0 +1,21 @@
+Scene 04 — Call to Action (3 seconds / 90 frames / 1920x1080)
+
+Background: Teal gradient (#0FA3B1 → #0a7a87 → #0a1628), diagonal 135°.
+20 small decorative white dots scattered randomly (opacity 10%).
+
+Frame 15–40: Headline scales in with spring (0.8→1.0) and fades in.
+- Text: "Your African Adventure / Starts Here"
+- 56px bold white, text-shadow, line-height 1.2, centered.
+
+Frame 40–70: Search bar wipes in (width: 0→560px) with fade.
+- White rounded pill (border-radius 50px), height 60px.
+- Placeholder text: 🔍 "Search destinations across Africa..."
+- Gray italic placeholder text, white background, box-shadow.
+
+Frame 60–80: Orange CTA button fades in.
+- Text: "Explore Now" — 20px bold white uppercase, letter-spacing 2px.
+- Background: #F5A623, border-radius 50px, padding 16×48px.
+- Box-shadow: orange glow.
+
+Frame 75–90: URL "tradisc.com" fades in.
+- 22px, white 90% opacity, letter-spacing 3px, lowercase.

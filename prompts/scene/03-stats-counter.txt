@@ -1,0 +1,21 @@
+Scene 03 — Stats Counter (4 seconds / 120 frames / 1920x1080)
+
+Background: Dark navy gradient (#0a1628 → #0d2137 → #0a1628).
+
+Frame 0–25: Title block fades in, centered top.
+- Eyebrow: "BY THE NUMBERS" — 14px, orange #F5A623, letter-spacing 5px.
+- Headline: "Why Travelers Choose Tradisc" — 40px bold white.
+
+Four stat cards appear in a horizontal row, staggered by 15 frames each:
+  Card 1 (frame 0):  🌍  "500+"   "Destinations"
+  Card 2 (frame 15): ✈️  "10K+"   "Travelers"
+  Card 3 (frame 30): ⭐  "4.9"    "Star Rating"
+  Card 4 (frame 45): 🏆  "50+"    "Awards"
+
+Each card:
+- Slides up from y+50 and fades in over 20 frames.
+- Counting animation: number counts up from 0 to final value over frames 10–55 (local time).
+- Style: 200px wide, glassmorphism (rgba white 5%, teal border, backdrop blur),
+  border-radius 16px, box-shadow.
+- Number: 52px bold teal #0FA3B1 with glow.
+- Label: 15px, white 70%, uppercase, letter-spacing 2px.

@@ -1,0 +1,22 @@
+{
+  "name": "tradisc-video",
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:01": "remotion render src/index.ts 01-brand-intro animations/01-brand-intro/out.mp4",
+    "render:02": "remotion render src/index.ts 02-cultural-heritage animations/02-cultural-heritage/out.mp4",
+    "render:03": "remotion render src/index.ts 03-stats-counter animations/03-stats-counter/out.mp4",
+    "render:04": "remotion render src/index.ts 04-call-to-action animations/04-call-to-action/out.mp4",
+    "render:all": "npm run render:01 && npm run render:02 && npm run render:03 && npm run render:04"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.434",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "remotion": "4.0.434"
+  },
+  "devDependencies": {
+    "@types/react": "18.2.0",
+    "typescript": "^5.9.3"
+  }
+}

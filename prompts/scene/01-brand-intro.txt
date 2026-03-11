@@ -1,0 +1,18 @@
+Scene 01 — Brand Intro (3 seconds / 90 frames / 1920x1080)
+
+Animation: Dark African dusk background (deep navy → forest green → dark earth gradient).
+Two concentric decorative circles (teal + orange, low opacity) centered on screen.
+
+Frame 0–20: "TRADISC" logo fades in and scales up from 0→1 with spring physics.
+- Font: Bold serif, 90px, teal #0FA3B1, letter-spacing 12px, uppercase.
+- Glow: text-shadow 0 0 40px rgba(15,163,177,0.6).
+- Thin golden divider line (200px wide, #F5A623) appears below logo.
+
+Frame 35–55: Tagline "DISCOVER AFRICA" slides up from y+30 and fades in.
+- Font: 32px, orange #F5A623, letter-spacing 6px, weight 300, uppercase.
+
+Frame 55–75: Subtitle fades in.
+- Text: "Rich Cultural Heritage · Vibrant Communities · Ancient Traditions"
+- Font: 18px, white 65% opacity, italic, letter-spacing 2px.
+
+Brand palette: Teal #0FA3B1, Orange #F5A623, background #0a1628 → #1a2a1a → #2d1b00.
